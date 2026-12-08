@@ -3,7 +3,8 @@ import type { Databases } from './src/types';
 export const databases: Databases = {
   2026: {
     text: '魔法のスプレットシート2026',
-    href: 'https://butter-lamb-af5.notion.site/302a1618c4548018818ff3015b1e303b?v=302a1618c45481c38510000ccd29ece5'
+    href: 'https://butter-lamb-af5.notion.site/302a1618c4548018818ff3015b1e303b?v=302a1618c45481c38510000ccd29ece5',
+    editHref: 'https://app.notion.com/p/302a1618c4548018818ff3015b1e303b?v=302a1618c45481c38510000ccd29ece5&source=copy_link',
   },
   2025: {
     text: '魔法のスプレッドシート2025',
