@@ -105,8 +105,14 @@ const hashtags = encodeURIComponent(`魔法のスプレッドシート,インタ
           魔法のスプレッドシートでは、インターンシップの情報をどなたでも編集していただけます。
           <br />
           <a href={latestDatabase.href} target="_blank">データベース</a> に新しいインターンシップの情報等を追加したり、誤った情報を修正したりしてください！
-          <br />
-          編集する場合は、Notion のリンクの形式を、<code>www.notion.com</code> に置き換えてください。
+          {
+            latestDatabase.editHref && (
+              <>
+                <br />
+                編集する場合は、<a href={latestDatabase.editHref} target="_blank" rel="noopener noreferrer">こちら</a>からお願いします。
+              </>
+            )
+          }
         </p>
         <a href={latestDatabase.href} target="_blank" class="content-card-link">
           <div class="content-card">
